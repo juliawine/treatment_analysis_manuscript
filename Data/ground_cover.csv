@@ -1,0 +1,1934 @@
+site,year,week,meter,transect_1,transect_2,transect_3,transect_4,transect_5,silv,yarding
+BP1A_Ground_VR,2024,1,1,litter,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,2,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,3,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,4,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,5,litter,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,6,litter,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,7,shrub,woody debris,shrub,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,8,litter,woody debris,shrub,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,9,litter,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,10,woody debris,woody debris,woody debris,regeneration,NA,VR,Ground
+BP1A_Ground_VR,2024,1,11,woody debris,litter,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,12,woody debris,litter,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,13,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,14,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,15,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,16,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,17,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,18,woody debris,woody debris,woody debris,shrub,NA,VR,Ground
+BP1A_Ground_VR,2024,1,19,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP1A_Ground_VR,2024,1,20,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP2B_Ground_Sel,2024,1,1,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,2,litter,litter,woody debris,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,3,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,4,shrub,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,5,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,6,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,7,woody debris,litter,litter,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,8,litter,litter,litter,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,9,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,10,litter,shrub,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,11,litter,woody debris,woody debris,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,12,litter,woody debris,shrub,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,13,litter,woody debris,shrub,forb,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,14,litter,woody debris,forb,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,15,litter,woody debris,woody debris,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,16,litter,woody debris,woody debris,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,17,litter,woody debris,woody debris,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,18,litter,litter,litter,litter,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,19,litter,woody debris,litter,woody debris,NA,Selection,Ground
+BP2B_Ground_Sel,2024,1,20,litter,litter,litter,litter,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,1,shrub,fern,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,2,shrub,moss,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,3,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,4,shrub,woody debris,woody debris,tree,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,5,shrub,shrub,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,6,shrub,woody debris,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,7,shrub,shrub,shrub,moss,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,8,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,9,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,10,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,11,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,12,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,13,shrub,shrub,shrub,tree,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,14,shrub,woody debris,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,15,shrub,woody debris,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,16,shrub,fern,woody debris,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,17,shrub,fern,tree,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,18,shrub,fern,woody debris,shrub,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,19,moss,shrub,shrub,woody debris,NA,Selection,Ground
+LB8A_Ground_Sel,2024,1,20,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+LB8B_Ground_VR,2024,1,1,litter,shrub,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,2,shrub,woody debris,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,3,litter,litter,tree,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,4,shrub,shrub,shrub,woody debris,NA,VR,Ground
+LB8B_Ground_VR,2024,1,5,woody debris,shrub,shrub,tree,NA,VR,Ground
+LB8B_Ground_VR,2024,1,6,woody debris,shrub,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,7,woody debris,tree,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,8,woody debris,litter,shrub,litter,NA,VR,Ground
+LB8B_Ground_VR,2024,1,9,woody debris,litter,litter,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,10,litter,litter,litter,woody debris,NA,VR,Ground
+LB8B_Ground_VR,2024,1,11,woody debris,woody debris,shrub,tree,NA,VR,Ground
+LB8B_Ground_VR,2024,1,12,woody debris,shrub,woody debris,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,13,woody debris,shrub,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,14,woody debris,shrub,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,15,woody debris,shrub,shrub,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,16,woody debris,shrub,woody debris,shrub,NA,VR,Ground
+LB8B_Ground_VR,2024,1,17,shrub,shrub,shrub,tree,NA,VR,Ground
+LB8B_Ground_VR,2024,1,18,shrub,shrub,tree,regeneration,NA,VR,Ground
+LB8B_Ground_VR,2024,1,19,litter,regeneration,shrub,litter,NA,VR,Ground
+LB8B_Ground_VR,2024,1,20,woody debris,shrub,shrub,litter,NA,VR,Ground
+MS10A_Ground_Sel,2024,1,1,litter,litter,litter,fern,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,2,litter,litter,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,3,litter,litter,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,4,litter,shrub,shrub,shrub,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,5,litter,shrub,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,6,litter,litter,woody debris,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,7,litter,litter,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,8,litter,woody debris,tree,tree,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,9,litter,litter,tree,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,10,litter,litter,fern,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,11,litter,litter,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,12,tree,litter,woody debris,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,13,litter,shrub,woody debris,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,14,litter,litter,woody debris,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,15,litter,litter,litter,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,16,litter,litter,tree,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,17,litter,litter,tree,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,18,woody debris,litter,tree,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,19,litter,litter,tree,woody debris,NA,Selection,Ground
+MS10A_Ground_Sel,2024,1,20,litter,litter,litter,woody debris,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,1,litter,litter,litter,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,2,litter,shrub,litter,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,3,litter,litter,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,4,fern,litter,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,5,litter,litter,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,6,litter,litter,fern,fern,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,7,litter,litter,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,8,fern,tree,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,9,fern,litter,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,10,fern,tree,fern,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,11,fern,tree,litter,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,12,tree,litter,litter,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,13,litter,forb,shrub,litter,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,14,litter,shrub,litter,shrub,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,15,litter,litter,litter,shrub,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,16,tree,litter,fern,shrub,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,17,litter,litter,fern,woody debris,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,18,litter,litter,fern,woody debris,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,19,litter,litter,fern,woody debris,NA,Selection,Ground
+MS9A_Ground_Sel,2024,1,20,litter,litter,fern,shrub,NA,Selection,Ground
+SF1A_Ground_VR,2024,1,1,litter,litter,litter,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,2,woody debris,litter,litter,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,3,woody debris,litter,litter,fern,NA,VR,Ground
+SF1A_Ground_VR,2024,1,4,woody debris,litter,litter,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,5,woody debris,woody debris,shrub,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,6,woody debris,litter,litter,fern,NA,VR,Ground
+SF1A_Ground_VR,2024,1,7,woody debris,litter,shrub,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,8,woody debris,tree,woody debris,fern,NA,VR,Ground
+SF1A_Ground_VR,2024,1,9,woody debris,litter,shrub,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,10,woody debris,litter,shrub,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,11,litter,litter,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,12,litter,litter,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,13,litter,woody debris,litter,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,14,litter,shrub,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,15,woody debris,litter,woody debris,litter,NA,VR,Ground
+SF1A_Ground_VR,2024,1,16,litter,litter,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,17,shrub,litter,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,18,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,19,shrub,shrub,shrub,woody debris,NA,VR,Ground
+SF1A_Ground_VR,2024,1,20,woody debris,shrub,litter,woody debris,NA,VR,Ground
+SF2A_Ground_Sel,2024,1,1,litter,litter,fern,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,2,woody debris,litter,fern,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,3,woody debris,litter,fern,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,4,woody debris,tree,shrub,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,5,woody debris,shrub,fern,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,6,woody debris,fern,forb,forb,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,7,litter,woody debris,fern,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,8,woody debris,woody debris,fern,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,9,woody debris,woody debris,fern,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,10,litter,woody debris,fern,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,11,woody debris,fern,fern,woody debris,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,12,woody debris,woody debris,forb,litter,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,13,woody debris,woody debris,litter,forb,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,14,litter,litter,litter,woody debris,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,15,litter,litter,woody debris,woody debris,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,16,woody debris,forb,litter,woody debris,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,17,litter,forb,fern,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,18,litter,fern,woody debris,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,19,woody debris,fern,woody debris,fern,NA,Selection,Ground
+SF2A_Ground_Sel,2024,1,20,woody debris,shrub,woody debris,fern,NA,Selection,Ground
+SF3A_Ground_VR,2024,1,1,woody debris,bare ground,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,2,woody debris,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,3,woody debris,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,4,woody debris,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,5,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,6,bare ground,bare ground,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,7,bare ground,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,8,bare ground,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,9,bare ground,woody debris,woody debris,bare ground,NA,VR,Ground
+SF3A_Ground_VR,2024,1,10,bare ground,woody debris,bare ground,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,11,woody debris,woody debris,bare ground,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,12,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,13,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,14,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,15,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,16,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,17,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,18,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,19,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+SF3A_Ground_VR,2024,1,20,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+BP2B_Ground_Sel,2025,1,1,forb,woody debris,woody debris,woody debris,litter,Selection,Ground
+BP2B_Ground_Sel,2025,1,2,woody debris,woody debris,woody debris,woody debris,litter,Selection,Ground
+BP2B_Ground_Sel,2025,1,3,woody debris,woody debris,litter,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,4,woody debris,shrub,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,5,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,6,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,9,tree,woody debris,woody debris,woody debris,litter,Selection,Ground
+BP2B_Ground_Sel,2025,1,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,12,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,13,forb,woody debris,woody debris,woody debris,tree,Selection,Ground
+BP2B_Ground_Sel,2025,1,14,forb,shrub,bare ground,woody debris,tree,Selection,Ground
+BP2B_Ground_Sel,2025,1,15,woody debris,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,16,forb,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,17,forb,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,18,forb,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+BP2B_Ground_Sel,2025,1,19,forb,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,2,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,3,woody debris,forb,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,4,woody debris,woody debris,woody debris,forb,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,5,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,6,fern,bare ground,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,8,fern,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,9,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,11,woody debris,litter,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,12,woody debris,litter,woody debris,bare ground,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,13,forb,tree,woody debris,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,14,forb,litter,woody debris,forb,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,15,fern,litter,fern,woody debris,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,16,forb,litter,woody debris,forb,litter,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,17,forb,litter,woody debris,forb,woody debris,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,18,forb,tree,bare ground,forb,litter,Selection,Ground
+CBTL1A_Ground_Sel,2025,1,19,forb,shrub,forb,woody debris,woody debris,Selection,Ground
+CBTL3A_Ground_VR,2025,1,1,fern,litter,woody debris,bare ground,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,2,litter,fern,woody debris,bare ground,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,3,litter,fern,bare ground,bare ground,fern,VR,Ground
+CBTL3A_Ground_VR,2025,1,4,litter,shrub,bare ground,bare ground,litter,VR,Ground
+CBTL3A_Ground_VR,2025,1,5,litter,shrub,woody debris,shrub,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,6,litter,woody debris,woody debris,shrub,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,7,litter,woody debris,woody debris,shrub,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,8,litter,woody debris,bare ground,litter,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,9,litter,woody debris,bare ground,woody debris,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,10,litter,woody debris,bare ground,shrub,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,11,woody debris,woody debris,bare ground,litter,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,12,woody debris,shrub,woody debris,litter,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,13,woody debris,shrub,woody debris,shrub,bare ground,VR,Ground
+CBTL3A_Ground_VR,2025,1,14,woody debris,bare ground,woody debris,shrub,shrub,VR,Ground
+CBTL3A_Ground_VR,2025,1,15,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,16,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,17,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,18,shrub,woody debris,woody debris,litter,woody debris,VR,Ground
+CBTL3A_Ground_VR,2025,1,19,tree,woody debris,bare ground,litter,shrub,VR,Ground
+CBTL3B_Ground_Sel,2025,1,1,forb,woody debris,woody debris,grass,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,2,woody debris,litter,woody debris,bare ground,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,3,forb,litter,litter,grass,regeneration,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,4,woody debris,litter,litter,grass,regeneration,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,5,woody debris,litter,litter,grass,regeneration,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,6,forb,litter,bare ground,woody debris,regeneration,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,7,litter,litter,woody debris,grass,regeneration,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,8,tree,litter,woody debris,grass,litter,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,9,woody debris,litter,woody debris,grass,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,10,woody debris,litter,woody debris,forb,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,11,woody debris,litter,woody debris,forb,bare ground,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,12,woody debris,litter,woody debris,forb,litter,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,13,woody debris,litter,litter,forb,litter,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,14,woody debris,fern,woody debris,forb,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,15,woody debris,fern,woody debris,woody debris,litter,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,16,woody debris,fern,woody debris,woody debris,litter,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,17,woody debris,fern,woody debris,woody debris,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,18,woody debris,litter,bare ground,woody debris,woody debris,Selection,Ground
+CBTL3B_Ground_Sel,2025,1,19,forb,forb,forb,litter,woody debris,Selection,Ground
+CCII2B_Ground_VR,2025,1,1,bare ground,bare ground,woody debris,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,2,bare ground,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,3,woody debris,bare ground,bare ground,bare ground,bare ground,VR,Ground
+CCII2B_Ground_VR,2025,1,4,woody debris,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,5,litter,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,6,litter,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,7,litter,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,8,litter,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,9,litter,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,10,litter,litter,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,11,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,12,woody debris,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,13,woody debris,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,14,shrub,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,15,woody debris,bare ground,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,16,bare ground,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,17,bare ground,woody debris,bare ground,bare ground,woody debris,VR,Ground
+CCII2B_Ground_VR,2025,1,18,bare ground,woody debris,bare ground,woody debris,bare ground,VR,Ground
+CCII2B_Ground_VR,2025,1,19,bare ground,woody debris,bare ground,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,1,woody debris,fern,litter,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,2,woody debris,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,3,woody debris,fern,shrub,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,4,woody debris,fern,NA,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,5,woody debris,fern,woody debris,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,6,woody debris,fern,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,7,woody debris,litter,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,8,woody debris,fern,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,9,shrub,forb,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,10,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,11,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,12,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+LB5A_Ground_VR,2025,1,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,14,shrub,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,15,woody debris,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,16,woody debris,fern,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,17,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,18,woody debris,woody debris,shrub,woody debris,woody debris,VR,Ground
+LB5A_Ground_VR,2025,1,19,woody debris,grass,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,1,woody debris,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,2,woody debris,shrub,woody debris,woody debris,bare ground,VR,Ground
+LB5B_Ground_VR,2025,1,3,woody debris,shrub,bare ground,woody debris,litter,VR,Ground
+LB5B_Ground_VR,2025,1,4,woody debris,shrub,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,5,woody debris,shrub,woody debris,bare ground,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,6,woody debris,shrub,woody debris,woody debris,shrub,VR,Ground
+LB5B_Ground_VR,2025,1,7,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,8,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,9,woody debris,woody debris,shrub,woody debris,shrub,VR,Ground
+LB5B_Ground_VR,2025,1,10,woody debris,woody debris,woody debris,bare ground,shrub,VR,Ground
+LB5B_Ground_VR,2025,1,11,woody debris,bare ground,woody debris,bare ground,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,12,woody debris,bare ground,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,13,shrub,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,14,tree,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,15,woody debris,woody debris,woody debris,bare ground,bare ground,VR,Ground
+LB5B_Ground_VR,2025,1,16,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,17,woody debris,woody debris,woody debris,bare ground,bare ground,VR,Ground
+LB5B_Ground_VR,2025,1,18,woody debris,litter,woody debris,bare ground,woody debris,VR,Ground
+LB5B_Ground_VR,2025,1,19,woody debris,litter,woody debris,bare ground,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,1,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,2,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,3,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,4,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,5,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,6,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,7,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,8,bare ground,woody debris,woody debris,bare ground,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,9,bare ground,woody debris,woody debris,forb,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,10,bare ground,woody debris,woody debris,forb,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,11,bare ground,woody debris,woody debris,forb,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,12,bare ground,woody debris,woody debris,forb,bare ground,VR,Ground
+SF1A_Ground_VR,2025,1,13,bare ground,woody debris,woody debris,forb,bare ground,VR,Ground
+SF1A_Ground_VR,2025,1,14,bare ground,woody debris,woody debris,woody debris,bare ground,VR,Ground
+SF1A_Ground_VR,2025,1,15,bare ground,woody debris,forb,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,16,woody debris,woody debris,woody debris,woody debris,forb,VR,Ground
+SF1A_Ground_VR,2025,1,17,woody debris,woody debris,woody debris,woody debris,forb,VR,Ground
+SF1A_Ground_VR,2025,1,18,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF1A_Ground_VR,2025,1,19,bare ground,woody debris,woody debris,forb,woody debris,VR,Ground
+SF2A_Ground_Sel,2025,1,1,woody debris,forb,woody debris,forb,forb,Selection,Ground
+SF2A_Ground_Sel,2025,1,2,woody debris,forb,woody debris,forb,forb,Selection,Ground
+SF2A_Ground_Sel,2025,1,3,litter,woody debris,fern,bare ground,forb,Selection,Ground
+SF2A_Ground_Sel,2025,1,4,litter,forb,forb,bare ground,forb,Selection,Ground
+SF2A_Ground_Sel,2025,1,5,forb,forb,forb,bare ground,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,6,forb,forb,forb,bare ground,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,7,forb,litter,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,8,litter,litter,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,9,litter,forb,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,10,bare ground,litter,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,11,litter,litter,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,12,litter,litter,fern,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,13,woody debris,woody debris,fern,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,14,forb,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,15,forb,forb,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,16,fern,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,17,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,18,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+SF2A_Ground_Sel,2025,1,19,woody debris,woody debris,fern,woody debris,woody debris,Selection,Ground
+SF3A_Ground_VR,2025,1,1,woody debris,bare ground,woody debris,bare ground,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,2,woody debris,bare ground,woody debris,bare ground,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,3,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,4,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,5,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,6,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,7,woody debris,bare ground,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,8,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,9,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,13,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,14,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,15,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,16,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,17,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,18,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SF3A_Ground_VR,2025,1,19,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CBTL3B_Ground_Sel,2024,2,1,forb,woody debris,shrub,litter,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,2,forb,regeneration,woody debris,litter,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,3,woody debris,woody debris,woody debris,regeneration,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,4,tree,forb,tree,litter,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,5,litter,forb,woody debris,fern,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,6,litter,tree,woody debris,grass,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,7,shrub,tree,forb,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,8,woody debris,tree,forb,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,9,woody debris,litter,fern,grass,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,10,litter,woody debris,fern,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,11,woody debris,litter,forb,fern,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,12,shrub,litter,forb,fern,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,13,shrub,litter,grass,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,14,shrub,litter,forb,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,15,litter,litter,forb,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,16,shrub,litter,forb,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,17,woody debris,shrub,grass,forb,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,18,woody debris,tree,forb,regeneration,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,19,woody debris,woody debris,grass,shrub,NA,Selection,Ground
+CBTL3B_Ground_Sel,2024,2,20,NA,NA,NA,NA,NA,Selection,Ground
+CBTL5B_Cable_Sel,2024,2,1,tree,fern,litter,woody debris,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,2,woody debris,fern,litter,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,3,litter,fern,fern,fern,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,4,litter,fern,fern,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,5,litter,fern,litter,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,6,fern,woody debris,woody debris,woody debris,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,7,grass,woody debris,woody debris,fern,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,8,litter,woody debris,tree,tree,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,9,fern,tree,tree,woody debris,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,10,fern,litter,litter,regeneration,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,11,regeneration,tree,litter,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,12,woody debris,litter,woody debris,regeneration,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,13,regeneration,litter,tree,woody debris,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,14,woody debris,fern,woody debris,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,15,tree,litter,woody debris,woody debris,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,16,woody debris,litter,shrub,litter,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,17,shrub,litter,shrub,tree,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,18,litter,tree,shrub,regeneration,NA,Selection,Cable
+CBTL5B_Cable_Sel,2024,2,19,fern,tree,shrub,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,1,forb,fern,fern,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,2,litter,shrub,forb,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,3,shrub,fern,shrub,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,4,fern,fern,tree,forb,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,5,tree,litter,forb,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,6,litter,regeneration,shrub,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,7,litter,regeneration,shrub,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,8,litter,litter,tree,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,9,tree,litter,tree,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,10,fern,litter,woody debris,forb,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,11,litter,regeneration,woody debris,woody debris,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,12,litter,fern,woody debris,litter,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,13,litter,fern,litter,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,14,litter,fern,regeneration,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,15,shrub,shrub,woody debris,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,16,shrub,litter,woody debris,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,17,fern,fern,woody debris,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,18,fern,litter,woody debris,shrub,NA,Selection,Cable
+MS8A_Cable_Sel,2024,2,19,litter,litter,woody debris,shrub,NA,Selection,Cable
+MS8B_Cable_VR,2024,2,1,forb,litter,litter,shrub,NA,VR,Cable
+MS8B_Cable_VR,2024,2,2,forb,litter,litter,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,3,forb,forb,woody debris,forb,NA,VR,Cable
+MS8B_Cable_VR,2024,2,4,forb,forb,woody debris,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,5,forb,forb,regeneration,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,6,forb,litter,litter,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,7,forb,litter,shrub,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,8,forb,tree,woody debris,shrub,NA,VR,Cable
+MS8B_Cable_VR,2024,2,9,forb,stump,woody debris,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,10,forb,litter,woody debris,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,11,woody debris,litter,woody debris,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,12,forb,litter,woody debris,woody debris,NA,VR,Cable
+MS8B_Cable_VR,2024,2,13,woody debris,litter,woody debris,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,14,litter,litter,woody debris,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,15,shrub,woody debris,woody debris,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,16,woody debris,litter,litter,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,17,woody debris,litter,litter,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,18,litter,litter,litter,litter,NA,VR,Cable
+MS8B_Cable_VR,2024,2,19,litter,woody debris,litter,litter,NA,VR,Cable
+MT2_Cable_VR,2024,2,1,fern,shrub,woody debris,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,2,woody debris,shrub,litter,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,3,woody debris,woody debris,ferb,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,4,woody debris,regeneration,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,5,woody debris,regeneration,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,6,fern,shrub,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,7,woody debris,shrub,woody debris,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,8,litter,shrub,woody debris,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,9,litter,shrub,litter,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,10,woody debris,litter,litter,tree,NA,VR,Cable
+MT2_Cable_VR,2024,2,11,fern,shrub,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,12,fern,shrub,litter,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,13,litter,shrub,woody debris,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,14,shrub,woody debris,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,15,fern,shrub,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,16,fern,shrub,litter,woody debris,NA,VR,Cable
+MT2_Cable_VR,2024,2,17,fern,shrub,litter,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,18,woody debris,woody debris,tree,forb,NA,VR,Cable
+MT2_Cable_VR,2024,2,19,fern,woody debris,litter,litter,NA,VR,Cable
+MT3_Cable_Sel,2024,2,1,forb,woody debris,fern,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,2,forb,forb,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,3,forb,woody debris,shrub,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,4,shrub,shrub,shrub,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,5,shrub,shrub,fern,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,6,tree,shrub,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,7,shrub,woody debris,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,8,tree,shrub,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,9,shrub,forb,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,10,woody debris,shrub,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,11,shrub,forb,woody debris,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,12,shrub,tree,shrub,fern,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,13,shrub,tree,fern,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,14,shrub,tree,woody debris,tree,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,15,shrub,shrub,rock/moss,forb,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,16,shrub,shrub,tree,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,17,shrub,shrub,tree,woody debris,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,18,shrub,shrub,shrub,forb,NA,Selection,Cable
+MT3_Cable_Sel,2024,2,19,tree,woody debris,woody debris,fern,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,1,fern,shrub,forb,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,2,litter,fern,litter,fern,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,3,litter,fern,fern,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,4,litter,litter,litter,tree,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,5,tree,litter,fern,tree,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,6,litter,woody debris,regeneration,woody debris,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,7,litter,litter,tree,fern,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,8,litter,litter,tree,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,9,litter,fern,tree,fern,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,10,litter,fern,tree,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,11,litter,forb,tree,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,12,litter,fern,woody debris,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,13,litter,woody debris,woody debris,bare ground,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,14,tree,shrub,tree,moss,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,15,tree,woody debris,litter,litter,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,16,fern,fern,regeneration,moss,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,17,litter,fern,tree,woody debris,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,18,litter,forb,tree,fern,NA,Selection,Cable
+SS1B_Cable_Sel,2024,2,19,shrub,forb,litter,shrub,NA,Selection,Cable
+SS1D_Cable_VR,2024,2,1,shrub,fern,fern,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,2,woody debris,shrub,shrub,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,3,shrub,fern,fern,shrub,NA,VR,Cable
+SS1D_Cable_VR,2024,2,4,shrub,fern,fern,woody debris,NA,VR,Cable
+SS1D_Cable_VR,2024,2,5,shrub,fern,fern,shrub,NA,VR,Cable
+SS1D_Cable_VR,2024,2,6,fern,fern,fern,shrub,NA,VR,Cable
+SS1D_Cable_VR,2024,2,7,fern,fern,shrub,shrub,NA,VR,Cable
+SS1D_Cable_VR,2024,2,8,tree,fern,fern,shrub,NA,VR,Cable
+SS1D_Cable_VR,2024,2,9,fern,litter,fern,forb,NA,VR,Cable
+SS1D_Cable_VR,2024,2,10,woody debris,fern,fern,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,11,shrub,litter,litter,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,12,shrub,fern,shrub,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,13,shrub,fern,fern,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,14,fern,litter,fern,tree,NA,VR,Cable
+SS1D_Cable_VR,2024,2,15,shrub,fern,fern,tree,NA,VR,Cable
+SS1D_Cable_VR,2024,2,16,shrub,tree,fern,tree,NA,VR,Cable
+SS1D_Cable_VR,2024,2,17,shrub,tree,fern,tree,NA,VR,Cable
+SS1D_Cable_VR,2024,2,18,fern,litter,fern,fern,NA,VR,Cable
+SS1D_Cable_VR,2024,2,19,shrub,shrub,shrub,fern,NA,VR,Cable
+LB7A_Ground_VR,2025,2,1,shrub,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,2,shrub,woody debris,woody debris,litter,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,3,shrub,woody debris,woody debris,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,4,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,5,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,6,woody debris,bare ground,woody debris,woody debris,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,7,woody debris,bare ground,shrub,litter,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,8,woody debris,bare ground,shrub,litter,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,9,woody debris,woody debris,shrub,litter,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,10,woody debris,woody debris,grass,litter,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,11,woody debris,woody debris,grass,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,12,woody debris,woody debris,grass,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,13,woody debris,woody debris,grass,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,14,woody debris,woody debris,bare ground,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,15,woody debris,woody debris,bare ground,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,16,woody debris,bare ground,bare ground,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,17,woody debris,bare ground,bare ground,woody debris,bare ground,VR,Ground
+LB7A_Ground_VR,2025,2,18,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+LB7A_Ground_VR,2025,2,19,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+LB8A_Ground_Sel,2025,2,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,2,bare ground,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,3,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,5,woody debris,litter,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,6,litter,litter,shrub,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,9,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,11,woody debris,bare ground,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,12,woody debris,bare ground,woody debris,woody debris,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,13,woody debris,bare ground,woody debris,shrub,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,14,woody debris,bare ground,woody debris,shrub,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,15,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,16,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,17,woody debris,woody debris,shrub,woody debris,litter,Selection,Ground
+LB8A_Ground_Sel,2025,2,18,woody debris,woody debris,shrub,shrub,woody debris,Selection,Ground
+LB8A_Ground_Sel,2025,2,19,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+LB8B_Ground_VR,2025,2,1,woody debris,litter,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,2,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,3,woody debris,woody debris,woody debris,woody debris,litter,VR,Ground
+LB8B_Ground_VR,2025,2,4,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+LB8B_Ground_VR,2025,2,5,woody debris,litter,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,6,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,7,woody debris,woody debris,woody debris,woody debris,forb,VR,Ground
+LB8B_Ground_VR,2025,2,8,woody debris,woody debris,woody debris,woody debris,litter,VR,Ground
+LB8B_Ground_VR,2025,2,9,bare ground,woody debris,woody debris,woody debris,litter,VR,Ground
+LB8B_Ground_VR,2025,2,10,bare ground,forb,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,11,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,12,litter,forb,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,13,litter,bare ground,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,14,bare ground,forb,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,15,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,16,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,17,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,18,woody debris,woody debris,litter,woody debris,woody debris,VR,Ground
+LB8B_Ground_VR,2025,2,19,woody debris,woody debris,litter,woody debris,woody debris,VR,Ground
+MS10A_Ground_Sel,2025,2,1,woody debris,litter,litter,litter,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,2,woody debris,litter,woody debris,woody debris,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,3,woody debris,litter,woody debris,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,4,regeneration,litter,woody debris,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,5,woody debris,woody debris,woody debris,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,6,woody debris,litter,shrub,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,7,woody debris,litter,shrub,forb,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,8,woody debris,litter,woody debris,forb,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,9,woody debris,woody debris,woody debris,forb,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,10,woody debris,woody debris,litter,forb,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,11,woody debris,woody debris,woody debris,woody debris,shrub,Selection,Ground
+MS10A_Ground_Sel,2025,2,12,woody debris,woody debris,woody debris,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,13,woody debris,woody debris,woody debris,woody debris,forb,Selection,Ground
+MS10A_Ground_Sel,2025,2,14,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,15,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,16,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,17,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,18,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS10A_Ground_Sel,2025,2,19,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,1,bare ground,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,2,bare ground,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,3,fern,woody debris,fern,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,5,litter,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,6,litter,woody debris,woody debris,litter,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,7,woody debris,woody debris,woody debris,litter,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,8,woody debris,woody debris,fern,litter,fern,Selection,Ground
+MS9A_Ground_Sel,2025,2,9,woody debris,woody debris,woody debris,litter,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,10,woody debris,woody debris,litter,litter,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,12,woody debris,woody debris,woody debris,woody debris,fern,Selection,Ground
+MS9A_Ground_Sel,2025,2,13,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,14,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,15,woody debris,woody debris,woody debris,woody debris,fern,Selection,Ground
+MS9A_Ground_Sel,2025,2,16,woody debris,woody debris,woody debris,woody debris,fern,Selection,Ground
+MS9A_Ground_Sel,2025,2,17,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,18,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+MS9A_Ground_Sel,2025,2,19,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+SC2A_Ground_CT,2025,2,1,woody debris,woody debris,woody debris,woody debris,litter,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,2,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,3,woody debris,woody debris,litter,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,4,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,5,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,6,woody debris,woody debris,regeneration,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,7,woody debris,woody debris,woody debris,woody debris,tree,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,8,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,9,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,10,shrub,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,11,shrub,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,12,shrub,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,13,litter,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,14,litter,woody debris,woody debris,woody debris,tree,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,15,litter,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,16,litter,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,17,litter,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,18,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SC2A_Ground_CT,2025,2,19,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1D_Cable_VR,2025,2,1,woody debris,woody debris,woody debris,litter,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,2,woody debris,woody debris,woody debris,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,3,woody debris,woody debris,shrub,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,4,woody debris,woody debris,shrub,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,5,woody debris,woody debris,litter,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,6,woody debris,woody debris,litter,litter,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,7,woody debris,woody debris,litter,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,8,woody debris,woody debris,bare ground,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,9,woody debris,woody debris,litter,forb,woody debris,VR,Cable
+SS1D_Cable_VR,2025,2,10,woody debris,woody debris,forb,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,11,woody debris,woody debris,forb,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,12,woody debris,woody debris,litter,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,13,woody debris,woody debris,shrub,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,14,woody debris,woody debris,fern,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,15,woody debris,litter,fern,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,16,woody debris,litter,woody debris,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,17,woody debris,woody debris,woody debris,forb,forb,VR,Cable
+SS1D_Cable_VR,2025,2,18,woody debris,woody debris,woody debris,fern,forb,VR,Cable
+SS1D_Cable_VR,2025,2,19,woody debris,woody debris,woody debris,woody debris,litter,VR,Cable
+UM1_Ground_VR_2019,2025,2,1,grass,woody debris,woody debris,fern,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,2,grass,woody debris,woody debris,fern,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,3,grass,shrub,woody debris,fern,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,4,grass,woody debris,tree,fern,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,5,grass,woody debris,woody debris,tree,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,6,shrub,shrub,tree,shrub,tree,VR,Ground
+UM1_Ground_VR_2019,2025,2,7,shrub,shrub,tree,shrub,fern,VR,Ground
+UM1_Ground_VR_2019,2025,2,8,shrub,shrub,litter,litter,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,9,shrub,woody debris,fern,litter,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,10,shrub,woody debris,litter,woody debris,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,11,shrub,tree,litter,woody debris,litter,VR,Ground
+UM1_Ground_VR_2019,2025,2,12,shrub,tree,litter,woody debris,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,13,shrub,tree,woody debris,woody debris,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,14,shrub,tree,litter,forb,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,15,tree,tree,litter,forb,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,16,tree,tree,litter,forb,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,17,tree,tree,litter,forb,woody debris,VR,Ground
+UM1_Ground_VR_2019,2025,2,18,tree,tree,litter,forb,shrub,VR,Ground
+UM1_Ground_VR_2019,2025,2,19,tree,tree,forb,forb,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,1,woody debris,forb,woody debris,woody debris,bare ground,VR,Ground
+UM2_Ground_VR_2019,2025,2,2,woody debris,forb,woody debris,grass,bare ground,VR,Ground
+UM2_Ground_VR_2019,2025,2,3,fern,forb,woody debris,grass,bare ground,VR,Ground
+UM2_Ground_VR_2019,2025,2,4,woody debris,forb,woody debris,grass,grass,VR,Ground
+UM2_Ground_VR_2019,2025,2,5,shrub,forb,shrub,grass,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,6,shrub,litter,shrub,forb,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,7,shrub,litter,woody debris,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,8,shrub,forb,shrub,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,9,woody debris,forb,fern,woody debris,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,10,shrub,forb,shrub,tree,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,11,shrub,forb,grass,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,12,shrub,forb,fern,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,13,shrub,forb,fern,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,14,shrub,forb,fern,shrub,fern,VR,Ground
+UM2_Ground_VR_2019,2025,2,15,shrub,woody debris,fern,shrub,shrub,VR,Ground
+UM2_Ground_VR_2019,2025,2,16,shrub,litter,fern,shrub,woody debris,VR,Ground
+UM2_Ground_VR_2019,2025,2,17,shrub,litter,fern,shrub,woody debris,VR,Ground
+UM2_Ground_VR_2019,2025,2,18,shrub,litter,fern,shrub,woody debris,VR,Ground
+UM2_Ground_VR_2019,2025,2,19,shrub,shrub,woody debris,shrub,tree,VR,Ground
+CBTL1A_Ground_Sel,2024,3,1,shrub,woody debris,litter,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,2,fern,woody debris,litter,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,3,fern,woody debris,woody debris,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,4,fern,shrub,fern,regeneration,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,5,fern,woody debris,woody debris,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,6,fern,woody debris,fern,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,7,fern,shrub,fern,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,8,fern,shrub,woody debris,tree,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,9,fern,fern,fern,woody debris,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,10,fern,litter,forb,woody debris,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,11,fern,fern,shrub,stump,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,12,fern,fern,litter,stump,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,13,shrub,fern,litter,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,14,woody debris,fern,litter,litter,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,15,shrub,fern,shrub,woody debris,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,16,shrub,litter,fern,shrub,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,17,fern,woody debris,litter,shrub,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,18,fern,tree,forb,shrub,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,19,fern,tree,woody debris,shrub,NA,Selection,Ground
+CBTL1A_Ground_Sel,2024,3,20,NA,NA,NA,NA,NA,Selection,Ground
+CBTL3A_Ground_VR,2024,3,1,shrub,shrub,woody debris,litter,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,2,shrub,grass,litter,litter,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,3,shrub,grass,woody debris,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,4,shrub,grass,woody debris,stump,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,5,woody debris,shrub,tree,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,6,fern,fern,litter,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,7,fern,shrub,woody debris,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,8,fern,woody debris,shrub,regeneration,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,9,shrub,woody debris,shrub,grass,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,10,shrub,woody debris,fern,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,11,shrub,fern,shrub,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,12,regeneration,woody debris,shrub,grass,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,13,woody debris,tree,shrub,grass,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,14,woody debris,woody debris,forb,grass,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,15,shrub,woody debris,regeneration,grass,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,16,shrub,forb,regeneration,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,17,shrub,woody debris,regeneration,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,18,fern,forb,grass,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,19,fern,woody debris,regeneration,shrub,NA,VR,Ground
+CBTL3A_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+CCII2A_Ground_Sel,2024,3,1,shrub,woody debris,shrub,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,2,forb,woody debris,shrub,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,3,forb,litter,shrub,litter,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,4,shrub,shrub,shrub,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,5,shrub,shrub,shrub,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,6,shrub,shrub,woody debris,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,7,shrub,litter,woody debris,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,8,shrub,tree,woody debris,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,9,shrub,litter,woody debris,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,10,shrub,woody debris,shrub,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,11,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,12,shrub,woody debris,bare ground,woody debris,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,13,shrub,woody debris,shrub,litter,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,14,litter,tree,forb,litter,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,15,shrub,shrub,forb,tree,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,16,woody debris,shrub,bare ground,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,17,woody debris,shrub,bare ground,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,18,woody debris,shrub,bare ground,shrub,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,19,shrub,shrub,woody debris,regeneration,NA,Selection,Ground
+CCII2A_Ground_Sel,2024,3,20,NA,NA,NA,NA,NA,Selection,Ground
+CCII2B_Ground_VR,2024,3,1,shrub,woody debris,shrub,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,2,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,3,shrub,woody debris,tree,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,4,woody debris,shrub,litter,woody debris,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,5,woody debris,woody debris,litter,woody debris,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,6,shrub,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,7,shrub,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,8,shrub,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,9,tree,litter,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,10,shrub,tree,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,11,shrub,tree,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,12,shrub,tree,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,13,litter,tree,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,14,litter,woody debris,woody debris,tree,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,15,woody debris,woody debris,woody debris,tree,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,16,litter,woody debris,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,17,woody debris,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,18,woody debris,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,19,litter,shrub,woody debris,shrub,NA,VR,Ground
+CCII2B_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,1,shrub,bare ground,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,2,woody debris,bare ground,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,3,woody debris,shrub,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,4,shrub,bare ground,woody debris,tree,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,5,shrub,woody debris,shrub,shrub,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,6,shrub,shrub,shrub,shrub,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,7,litter,shrub,shrub,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,8,shrub,bare ground,shrub,shrub,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,9,shrub,woody debris,tree,regeneration,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,10,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,11,tree,woody debris,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,12,shrub,woody debris,woody debris,litter,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,13,shrub,woody debris,woody debris,tree,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,14,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,15,shrub,woody debris,woody debris,litter,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,16,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,17,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,18,shrub,woody debris,woody debris,tree,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,19,shrub,shrub,woody debris,litter,NA,VR,Ground
+CTA1A_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+LB5A_Ground_VR,2024,3,1,shrub,forb,shrub,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,2,shrub,fern,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,3,shrub,forb,woody debris,moss,NA,VR,Ground
+LB5A_Ground_VR,2024,3,4,tree,woody debris,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,5,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,6,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,7,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,8,fern,forb,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,9,fern,woody debris,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,10,moss,shrub,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,11,fern,fern,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,12,fern,fern,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,13,woody debris,fern,tree,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,14,fern,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,15,forb,moss,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,16,forb,moss,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,17,forb,woody debris,woody debris,woody debris,NA,VR,Ground
+LB5A_Ground_VR,2024,3,18,fern,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,19,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+LB5A_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+LB5B_Ground_VR,2024,3,1,shrub,regeneration,tree,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,2,shrub,shrub,litter,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,3,shrub,shrub,litter,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,4,shrub,shrub,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,5,litter,shrub,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,6,litter,shrub,shrub,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,7,shrub,shrub,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,8,tree,regeneration,forb,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,9,litter,woody debris,forb,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,10,litter,shrub,litter,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,11,litter,litter,litter,moss,NA,VR,Ground
+LB5B_Ground_VR,2024,3,12,litter,litter,litter,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,13,shrub,litter,litter,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,14,shrub,regeneration,litter,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,15,shrub,regeneration,woody debris,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,16,shrub,regeneration,woody debris,woody debris,NA,VR,Ground
+LB5B_Ground_VR,2024,3,17,shrub,regeneration,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,18,forb,regeneration,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,19,shrub,tree,shrub,shrub,NA,VR,Ground
+LB5B_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+LB7A_Ground_VR,2024,3,1,woody debris,woody debris,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,2,shrub,woody debris,moss,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,3,shrub,forb,shrub,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,4,woody debris,forb,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,5,woody debris,forb,woody debris,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,6,shrub,forb,woody debris,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,7,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,8,woody debris,shrub,woody debris,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,9,woody debris,shrub,shrub,woody debris,NA,VR,Ground
+LB7A_Ground_VR,2024,3,10,woody debris,shrub,tree,tree,NA,VR,Ground
+LB7A_Ground_VR,2024,3,11,woody debris,shrub,tree,tree,NA,VR,Ground
+LB7A_Ground_VR,2024,3,12,shrub,shrub,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,13,shrub,woody debris,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,14,shrub,forb,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,15,shrub,moss,shrub,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,16,shrub,woody debris,litter,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,17,woody debris,woody debris,litter,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,18,shrub,woody debris,litter,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,19,woody debris,shrub,litter,shrub,NA,VR,Ground
+LB7A_Ground_VR,2024,3,20,NA,NA,NA,NA,NA,VR,Ground
+POG1A_Cable_Sel,2024,3,1,woody debris,shrub,litter,fern,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,2,woody debris,litter,tree,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,3,tree,litter,forb,fern,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,4,shrub,fern,tree,fern,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,5,woody debris,litter,tree,litter,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,6,woody debris,forb,litter,fern,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,7,woody debris,fern,woody debris,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,8,tree,litter,shrub,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,9,woody debris,shrub,shrub,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,10,woody debris,woody debris,litter,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,11,woody debris,tree,shrub,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,12,woody debris,tree,shrub,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,13,shrub,woody debris,woody debris,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,14,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,15,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,16,tree,shrub,litter,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,17,litter,tree,fern,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,18,shrub,fern,shrub,woody debris,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,19,woody debris,woody debris,shrub,fern,NA,Selection,Cable
+POG1A_Cable_Sel,2024,3,20,NA,NA,NA,NA,NA,Selection,Cable
+SF_2A_Ground_Sel_post,2024,3,1,woody debris,bare ground,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,2,woody debris,shrub,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,3,woody debris,woody debris,bare ground,fern,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,4,fern,woody debris,bare ground,fern,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,5,woody debris,woody debris,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,6,bare ground,woody debris,bare ground,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,7,bare ground,shrub,bare ground,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,8,woody debris,fern,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,9,bare ground,fern,bare ground,fern,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,10,woody debris,fern,woody debris,fern,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,11,woody debris,fern,woody debris,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,12,woody debris,shrub,woody debris,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,13,woody debris,woody debris,woody debris,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,14,woody debris,shrub,woody debris,tree,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,15,woody debris,fern,woody debris,shrub,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,16,woody debris,woody debris,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,17,woody debris,fern,woody debris,forb,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,18,fern,litter,fern,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,19,woody debris,fern,fern,woody debris,NA,Selection,Ground
+SF_2A_Ground_Sel_post,2024,3,20,NA,NA,NA,NA,NA,Selection,Ground
+BR_Ground_CT,2025,3,1,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,2,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,3,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,4,woody debris,forb,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,5,woody debris,regeneration,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,6,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,7,tree,forb,woody debris,woody debris,tree,Comm_thin,Ground
+BR_Ground_CT,2025,3,8,woody debris,forb,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,9,woody debris,forb,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,10,woody debris,forb,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,11,woody debris,woody debris,regeneration,woody debris,tree,Comm_thin,Ground
+BR_Ground_CT,2025,3,12,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,13,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,14,woody debris,woody debris,regeneration,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,15,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,16,woody debris,woody debris,woody debris,forb,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,17,woody debris,woody debris,woody debris,forb,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,18,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+BR_Ground_CT,2025,3,19,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+CCS1_Ground_VR_2021,2025,3,1,grass,forb,grass,woody debris,woody debris,VR,Ground
+CCS1_Ground_VR_2021,2025,3,2,grass,forb,litter,woody debris,regeneration,VR,Ground
+CCS1_Ground_VR_2021,2025,3,3,grass,forb,litter,woody debris,woody debris,VR,Ground
+CCS1_Ground_VR_2021,2025,3,4,grass,woody debris,litter,woody debris,fern,VR,Ground
+CCS1_Ground_VR_2021,2025,3,5,forb,fern,litter,woody debris,fern,VR,Ground
+CCS1_Ground_VR_2021,2025,3,6,bare ground,fern,litter,woody debris,fern,VR,Ground
+CCS1_Ground_VR_2021,2025,3,7,forb,forb,litter,woody debris,grass,VR,Ground
+CCS1_Ground_VR_2021,2025,3,8,forb,grass,woody debris,woody debris,bare ground,VR,Ground
+CCS1_Ground_VR_2021,2025,3,9,litter,fern,litter,woody debris,grass,VR,Ground
+CCS1_Ground_VR_2021,2025,3,10,woody debris,woody debris,litter,woody debris,fern,VR,Ground
+CCS1_Ground_VR_2021,2025,3,11,woody debris,woody debris,litter,woody debris,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,12,woody debris,woody debris,litter,grass,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,13,woody debris,woody debris,woody debris,grass,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,14,tree,forb,woody debris,grass,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,15,woody debris,tree,tree,tree,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,16,woody debris,tree,woody debris,forb,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,17,litter,tree,woody debris,tree,forb,VR,Ground
+CCS1_Ground_VR_2021,2025,3,18,litter,tree,woody debris,tree,grass,VR,Ground
+CCS1_Ground_VR_2021,2025,3,19,forb,tree,woody debris,tree,forb,VR,Ground
+CCS2_Ground_VR_2021,2025,3,1,grass,woody debris,grass,woody debris,woody debris,VR,Ground
+CCS2_Ground_VR_2021,2025,3,2,grass,woody debris,grass,woody debris,woody debris,VR,Ground
+CCS2_Ground_VR_2021,2025,3,3,grass,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CCS2_Ground_VR_2021,2025,3,4,grass,woody debris,grass,woody debris,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,5,grass,woody debris,grass,fern,woody debris,VR,Ground
+CCS2_Ground_VR_2021,2025,3,6,grass,woody debris,grass,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,7,grass,woody debris,grass,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,8,grass,woody debris,woody debris,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,9,grass,woody debris,forb,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,10,grass,woody debris,forb,shrub,regeneration,VR,Ground
+CCS2_Ground_VR_2021,2025,3,11,grass,grass,shrub,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,12,woody debris,grass,forb,grass,woody debris,VR,Ground
+CCS2_Ground_VR_2021,2025,3,13,tree,grass,forb,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,14,woody debris,grass,forb,grass,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,15,litter,grass,forb,woody debris,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,16,grass,grass,forb,bare ground,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,17,NA,grass,forb,woody debris,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,18,NA,grass,forb,woody debris,grass,VR,Ground
+CCS2_Ground_VR_2021,2025,3,19,NA,grass,woody debris,woody debris,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,1,grass,forb,grass,woody debris,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,2,grass,bare ground,grass,woody debris,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,3,woody debris,woody debris,grass,woody debris,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,4,woody debris,woody debris,grass,woody debris,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,5,woody debris,woody debris,grass,shrub,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,6,woody debris,woody debris,grass,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,7,litter,woody debris,litter,shrub,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,8,woody debris,grass,litter,woody debris,regeneration,VR,Ground
+SL1_Ground_VR_2019,2025,3,9,woody debris,grass,litter,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,10,woody debris,woody debris,litter,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,11,woody debris,woody debris,bare ground,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,12,woody debris,woody debris,litter,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,13,woody debris,grass,shrub,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,14,woody debris,litter,grass,grass,grass,VR,Ground
+SL1_Ground_VR_2019,2025,3,15,woody debris,litter,grass,grass,woody debris,VR,Ground
+SL1_Ground_VR_2019,2025,3,16,woody debris,litter,grass,grass,woody debris,VR,Ground
+SL1_Ground_VR_2019,2025,3,17,woody debris,litter,grass,grass,woody debris,VR,Ground
+SL1_Ground_VR_2019,2025,3,18,woody debris,litter,woody debris,grass,woody debris,VR,Ground
+SL1_Ground_VR_2019,2025,3,19,woody debris,litter,woody debris,grass,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,1,grass,shrub,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,2,woody debris,litter,woody debris,grass,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,3,grass,woody debris,woody debris,grass,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,4,grass,tree,woody debris,grass,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,5,grass,tree,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,6,shrub,tree,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,7,forb,tree,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,8,forb,tree,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,9,grass,litter,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,12,woody debris,woody debris,shrub,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,13,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,14,woody debris,woody debris,shrub,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,15,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,16,woody debris,woody debris,woody debris,shrub,regeneration,VR,Ground
+SL2_Ground_VR_2019,2025,3,17,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL2_Ground_VR_2019,2025,3,18,woody debris,woody debris,woody debris,shrub,shrub,VR,Ground
+SL2_Ground_VR_2019,2025,3,19,woody debris,woody debris,woody debris,woody debris,shrub,VR,Ground
+SS1B_Cable_Sel,2025,3,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,2,woody debris,woody debris,stump,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,3,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,5,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,6,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,8,woody debris,woody debris,woody debris,woody debris,litter,Selection,Cable
+SS1B_Cable_Sel,2025,3,9,woody debris,woody debris,woody debris,woody debris,forb,Selection,Cable
+SS1B_Cable_Sel,2025,3,10,litter,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,11,litter,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,12,woody debris,woody debris,tree,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,13,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,14,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,15,fern,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,16,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+SS1B_Cable_Sel,2025,3,17,woody debris,woody debris,woody debris,woody debris,litter,Selection,Cable
+SS1B_Cable_Sel,2025,3,18,woody debris,woody debris,woody debris,woody debris,litter,Selection,Cable
+SS1B_Cable_Sel,2025,3,19,woody debris,woody debris,woody debris,tree,fern,Selection,Cable
+SS1E_Ground_CT,2025,3,1,woody debris,woody debris,litter,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,2,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,3,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,4,woody debris,woody debris,woody debris,woody debris,forb,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,5,woody debris,woody debris,woody debris,woody debris,fern,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,6,woody debris,regeneration,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,7,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,8,woody debris,woody debris,forb,forb,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,9,fern,woody debris,forb,forb,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,10,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,11,forb,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,12,forb,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,13,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,14,fern,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,15,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,16,forb,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,17,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,18,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+SS1E_Ground_CT,2025,3,19,woody debris,forb,woody debris,woody debris,woody debris,Comm_thin,Ground
+NRC_Ground_VR,2024,4,1,litter,woody debris,woody debris,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,2,litter,woody debris,woody debris,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,3,shrub,litter,forb,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,4,tree,shrub,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,5,shrub,shrub,shrub,litter,NA,VR,Ground
+NRC_Ground_VR,2024,4,6,shrub,shrub,shrub,litter,NA,VR,Ground
+NRC_Ground_VR,2024,4,7,shrub,fern,litter,litter,NA,VR,Ground
+NRC_Ground_VR,2024,4,8,shrub,woody debris,shrub,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,9,litter,shrub,woody debris,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,10,shrub,grass,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,11,shrub,shrub,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,12,forb,shrub,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,13,shrub,shrub,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,14,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,15,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,16,shrub,shrub,shrub,shrub,NA,VR,Ground
+NRC_Ground_VR,2024,4,17,litter,woody debris,shrub,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,18,shrub,shrub,shrub,woody debris,NA,VR,Ground
+NRC_Ground_VR,2024,4,19,woody debris,shrub,tree,grass,NA,VR,Ground
+NRC_Ground_VR,2024,4,20,NA,NA,NA,NA,NA,VR,Ground
+UC_Cable_VR,2024,4,1,tree,litter,litter,woody debris,NA,VR,Cable
+UC_Cable_VR,2024,4,2,woody debris,woody debris,shrub,litter,NA,VR,Cable
+UC_Cable_VR,2024,4,3,woody debris,woody debris,woody debris,litter,NA,VR,Cable
+UC_Cable_VR,2024,4,4,woody debris,shrub,shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,5,woody debris,shrub,tree,tree,NA,VR,Cable
+UC_Cable_VR,2024,4,6,shrub,shrub,woody debris,litter,NA,VR,Cable
+UC_Cable_VR,2024,4,7,litter,shrub,woody debris,woody debris,NA,VR,Cable
+UC_Cable_VR,2024,4,8,litter,tree,tree,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,9,litter,woody debris,litter,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,10,shrub,woody debris,woody debris,litter,NA,VR,Cable
+UC_Cable_VR,2024,4,11,shrub,shrub,shrub,woody debris,NA,VR,Cable
+UC_Cable_VR,2024,4,12,shrub,shrub,shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,13,shrub,shrub,shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,14,shrub,tree,dead shrub,tree,NA,VR,Cable
+UC_Cable_VR,2024,4,15,tree,woody debris,dead shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,16,shrub,woody debris,dead shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,17,shrub,woody debris,dead shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,18,woody debris,woody debris,shrub,dead shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,19,shrub,shrub,shrub,shrub,NA,VR,Cable
+UC_Cable_VR,2024,4,20,NA,NA,NA,NA,NA,VR,Cable
+WG1_Cable_VR,2024,4,1,litter,shrub,shrub,woody debris,NA,VR,Cable
+WG1_Cable_VR,2024,4,2,litter,woody debris,shrub,woody debris,NA,VR,Cable
+WG1_Cable_VR,2024,4,3,woody debris,moss,litter,woody debris,NA,VR,Cable
+WG1_Cable_VR,2024,4,4,woody debris,shrub,shrub,litter,NA,VR,Cable
+WG1_Cable_VR,2024,4,5,shrub,shrub,litter,litter,NA,VR,Cable
+WG1_Cable_VR,2024,4,6,shrub,shrub,moss,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,7,tree,shrub,litter,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,8,shrub,shrub,shrub,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,9,shrub,litter,shrub,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,10,shrub,litter,shrub,litter,NA,VR,Cable
+WG1_Cable_VR,2024,4,11,shrub,shrub,litter,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,12,shrub,woody debris,litter,woody debris,NA,VR,Cable
+WG1_Cable_VR,2024,4,13,litter,woody debris,litter,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,14,shrub,woody debris,litter,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,15,tree,woody debris,moss,bare ground,NA,VR,Cable
+WG1_Cable_VR,2024,4,16,woody debris,woody debris,woody debris,tree,NA,VR,Cable
+WG1_Cable_VR,2024,4,17,woody debris,shrub,shrub,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,18,tree,shrub,shrub,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,19,litter,shrub,shrub,shrub,NA,VR,Cable
+WG1_Cable_VR,2024,4,20,NA,NA,NA,NA,NA,VR,Cable
+YB1A_Cable_Sel,2024,4,1,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,2,woody debris,woody debris,tree,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,3,tree,shrub,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,4,tree,shrub,woody debris,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,5,woody debris,fern,shrub,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,6,woody debris,woody debris,shrub,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,7,litter,woody debris,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,8,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,9,woody debris,litter,tree,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,10,woody debris,woody debris,litter,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,11,tree,woody debris,bare ground,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,12,litter,woody debris,litter,fern,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,13,woody debris,woody debris,woody debris,shrub,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,14,woody debris,fern,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,15,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,16,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,17,tree,shrub,tree,tree,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,18,woody debris,shrub,woody debris,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,19,woody debris,shrub,woody debris,litter,NA,Selection,Cable
+YB1A_Cable_Sel,2024,4,20,NA,NA,NA,NA,NA,Selection,Cable
+YB1B_Ground_Sel,2024,4,1,shrub,forb,woody debris,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,2,shrub,shrub,shrub,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,3,shrub,woody debris,woody debris,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,4,shrub,woody debris,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,5,shrub,woody debris,litter,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,6,litter,bare ground,regeneration,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,7,woody debris,woody debris,regeneration,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,8,woody debris,tree,regeneration,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,9,fern,forb,regeneration,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,10,fern,forb,regeneration,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,11,fern,forb,regeneration,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,12,fern,forb,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,13,shrub,litter,shrub,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,14,woody debris,shrub,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,15,woody debris,shrub,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,16,shrub,shrub,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,17,shrub,shrub,woody debris,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,18,fern,shrub,shrub,shrub,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,19,fern,shrub,shrub,woody debris,NA,Selection,Ground
+YB1B_Ground_Sel,2024,4,20,NA,NA,NA,NA,NA,Selection,Ground
+YB2A_Cable_Sel,2024,4,1,woody debris,shrub,tree,woody debris,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,2,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,3,woody debris,shrub,woody debris,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,4,woody debris,shrub,shrub,woody debris,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,5,litter,woody debris,woody debris,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,6,woody debris,woody debris,litter,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,7,tree,shrub,litter,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,8,woody debris,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,9,woody debris,woody debris,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,10,woody debris,shrub,woody debris,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,11,shrub,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,12,shrub,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,13,woody debris,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,14,shrub,shrub,woody debris,woody debris,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,15,tree,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,16,shrub,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,17,shrub,woody debris,woody debris,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,18,regeneration,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,19,regeneration,shrub,shrub,shrub,NA,Selection,Cable
+YB2A_Cable_Sel,2024,4,20,NA,NA,NA,NA,NA,Selection,Cable
+YB2B_Ground_Sel,2024,4,1,woody debris,shrub,regeneration,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,2,shrub,woody debris,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,3,shrub,woody debris,litter,woody debris,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,4,shrub,shrub,litter,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,5,woody debris,moss,litter,woody debris,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,6,woody debris,shrub,woody debris,woody debris,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,7,woody debris,shrub,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,8,woody debris,woody debris,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,9,woody debris,woody debris,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,10,woody debris,woody debris,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,11,shrub,shrub,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,12,shrub,woody debris,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,13,shrub,shrub,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,14,shrub,shrub,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,15,shrub,shrub,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,16,shrub,woody debris,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,17,woody debris,shrub,woody debris,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,18,shrub,shrub,shrub,shrub,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,19,shrub,shrub,woody debris,woody debris,NA,Selection,Ground
+YB2B_Ground_Sel,2024,4,20,NA,NA,NA,NA,NA,Selection,Ground
+YB3_Ground_VR_Post,2024,4,1,woody debris,shrub,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,2,woody debris,shrub,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,3,woody debris,shrub,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,4,woody debris,woody debris,litter,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,5,woody debris,woody debris,litter,litter,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,6,shrub,woody debris,tree,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,7,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,8,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,9,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,10,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,11,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,12,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,13,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,14,tree,woody debris,woody debris,shrub,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,15,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,16,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,17,woody debris,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,18,shrub,woody debris,woody debris,woody debris,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,19,woody debris,bare ground,woody debris,bare ground,NA,VR,Ground
+YB3_Ground_VR_Post,2024,4,20,NA,NA,NA,NA,NA,VR,Ground
+YB3A_Cable_VR,2024,4,1,woody debris,litter,woody debris,litter,NA,VR,Cable
+YB3A_Cable_VR,2024,4,2,litter,shrub,litter,tree,NA,VR,Cable
+YB3A_Cable_VR,2024,4,3,tree,litter,woody debris,tree,NA,VR,Cable
+YB3A_Cable_VR,2024,4,4,litter,litter,woody debris,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,5,litter,woody debris,woody debris,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,6,litter,woody debris,woody debris,litter,NA,VR,Cable
+YB3A_Cable_VR,2024,4,7,woody debris,litter,woody debris,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,8,woody debris,woody debris,litter,shrub,NA,VR,Cable
+YB3A_Cable_VR,2024,4,9,woody debris,woody debris,woody debris,tree,NA,VR,Cable
+YB3A_Cable_VR,2024,4,10,woody debris,woody debris,litter,tree,NA,VR,Cable
+YB3A_Cable_VR,2024,4,11,woody debris,tree,litter,shrub,NA,VR,Cable
+YB3A_Cable_VR,2024,4,12,tree,tree,tree,shrub,NA,VR,Cable
+YB3A_Cable_VR,2024,4,13,woody debris,tree,litter,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,14,woody debris,shrub,woody debris,shrub,NA,VR,Cable
+YB3A_Cable_VR,2024,4,15,woody debris,shrub,litter,shrub,NA,VR,Cable
+YB3A_Cable_VR,2024,4,16,litter,woody debris,litter,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,17,forb,woody debris,woody debris,woody debris,NA,VR,Cable
+YB3A_Cable_VR,2024,4,18,shrub,litter,woody debris,litter,NA,VR,Cable
+YB3A_Cable_VR,2024,4,19,shrub,litter,woody debris,litter,NA,VR,Cable
+YB3A_Cable_VR,2024,4,20,NA,NA,NA,NA,NA,VR,Cable
+BP1A_Ground_VR,2025,4,1,woody debris,woody debris,woody debris,litter,bare ground,VR,Ground
+BP1A_Ground_VR,2025,4,2,woody debris,woody debris,woody debris,bare ground,bare ground,VR,Ground
+BP1A_Ground_VR,2025,4,3,woody debris,woody debris,shrub,bare ground,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,4,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,5,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,6,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,7,woody debris,woody debris,shrub,bare ground,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,8,forb,woody debris,shrub,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,9,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,10,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,12,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,13,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,14,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,15,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,16,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,17,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,18,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+BP1A_Ground_VR,2025,4,19,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+CCII2A_Ground_Sel,2025,4,1,woody debris,litter,shrub,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,2,woody debris,litter,shrub,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,3,woody debris,shrub,shrub,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,4,woody debris,woody debris,bare ground,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,5,woody debris,shrub,woody debris,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,6,bare ground,shrub,woody debris,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,7,woody debris,shrub,woody debris,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,8,woody debris,regeneration,woody debris,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,9,woody debris,regeneration,woody debris,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,10,shrub,woody debris,woody debris,regeneration,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,11,shrub,woody debris,woody debris,regeneration,bare ground,Selection,Ground
+CCII2A_Ground_Sel,2025,4,12,shrub,bare ground,woody debris,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,13,shrub,bare ground,woody debris,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,14,shrub,bare ground,bare ground,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,15,shrub,bare ground,bare ground,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,16,shrub,bare ground,bare ground,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,17,shrub,bare ground,woody debris,shrub,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,18,tree,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+CCII2A_Ground_Sel,2025,4,19,litter,woody debris,woody debris,woody debris,tree,Selection,Ground
+FET3_Ground_CT,2025,4,1,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,2,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,3,woody debris,woody debris,woody debris,woody debris,grass,Comm_thin,Ground
+FET3_Ground_CT,2025,4,4,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,5,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,6,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,7,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,8,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,9,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,10,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,11,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,12,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,13,woody debris,woody debris,woody debris,tree,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,14,woody debris,woody debris,regeneration,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,15,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,16,fern,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,17,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,18,woody debris,woody debris,woody debris,shrub,woody debris,Comm_thin,Ground
+FET3_Ground_CT,2025,4,19,woody debris,woody debris,woody debris,woody debris,shrub,Comm_thin,Ground
+HS1_Ground_VR_2022,2025,4,1,forb,woody debris,woody debris,forb,litter,VR,Ground
+HS1_Ground_VR_2022,2025,4,2,bare ground,woody debris,woody debris,forb,bare ground,VR,Ground
+HS1_Ground_VR_2022,2025,4,3,bare ground,forb,forb,forb,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,4,bare ground,bare ground,forb,forb,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,5,grass,forb,shrub,forb,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,6,grass,woody debris,woody debris,forb,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,7,grass,woody debris,woody debris,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,8,grass,bare ground,woody debris,bare ground,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,9,grass,forb,woody debris,shrub,grass,VR,Ground
+HS1_Ground_VR_2022,2025,4,10,bare ground,forb,woody debris,regeneration,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,11,regeneration,woody debris,shrub,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,12,regeneration,tree,shrub,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,13,woody debris,tree,shrub,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,14,woody debris,tree,woody debris,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,15,woody debris,grass,shrub,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,16,woody debris,grass,woody debris,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,17,woody debris,grass,forb,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,18,woody debris,woody debris,bare ground,woody debris,forb,VR,Ground
+HS1_Ground_VR_2022,2025,4,19,woody debris,grass,woody debris,woody debris,forb,VR,Ground
+HS2_Ground_VR_2022,2025,4,1,woody debris,grass,bare ground,bare ground,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,2,woody debris,grass,bare ground,grass,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,3,grass,grass,woody debris,grass,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,4,grass,grass,woody debris,grass,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,5,grass,grass,woody debris,grass,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,6,grass,grass,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,7,grass,grass,forb,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,8,woody debris,woody debris,litter,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,9,woody debris,grass,woody debris,woody debris,forb,VR,Ground
+HS2_Ground_VR_2022,2025,4,10,woody debris,grass,woody debris,woody debris,bare ground,VR,Ground
+HS2_Ground_VR_2022,2025,4,11,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,12,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,13,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,14,forb,woody debris,woody debris,grass,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,15,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,16,woody debris,grass,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,17,woody debris,grass,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,18,woody debris,grass,woody debris,woody debris,woody debris,VR,Ground
+HS2_Ground_VR_2022,2025,4,19,forb,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NFE1_Ground_CT,2025,4,1,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,2,woody debris,woody debris,woody debris,bare ground,fern,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,3,woody debris,woody debris,woody debris,woody debris,bare ground,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,4,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,5,woody debris,woody debris,woody debris,woody debris,bare ground,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,6,woody debris,woody debris,woody debris,woody debris,bare ground,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,7,woody debris,woody debris,bare ground,woody debris,bare ground,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,8,woody debris,woody debris,bare ground,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,9,woody debris,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,10,fern,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,11,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,12,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,13,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,14,woody debris,woody debris,woody debris,woody debris,litter,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,15,woody debris,woody debris,bare ground,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,16,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,17,fern,woody debris,forb,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,18,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE1_Ground_CT,2025,4,19,shrub,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,1,shrub,woody debris,woody debris,woody debris,grass,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,2,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,3,tree,regeneration,grass,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,4,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,5,shrub,woody debris,woody debris,woody debris,grass,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,6,shrub,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,7,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,8,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,9,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,10,litter,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,11,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,12,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,13,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,14,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,15,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,16,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,17,woody debris,woody debris,woody debris,woody debris,fern,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,18,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+NFE2_Ground_CT,2025,4,19,shrub,woody debris,woody debris,tree,woody debris,Comm_thin,Ground
+SL3_Ground_VR_2019,2025,4,1,grass,woody debris,woody debris,woody debris,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,2,grass,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,3,grass,woody debris,woody debris,woody debris,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,4,grass,woody debris,woody debris,woody debris,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,5,grass,woody debris,woody debris,grass,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,6,grass,woody debris,woody debris,grass,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,7,grass,woody debris,woody debris,grass,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,8,grass,woody debris,woody debris,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,9,grass,woody debris,woody debris,grass,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,10,grass,woody debris,regeneration,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,11,grass,woody debris,grass,grass,woody debris,VR,Ground
+SL3_Ground_VR_2019,2025,4,12,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,13,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,14,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,15,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,16,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,17,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,18,grass,woody debris,grass,grass,grass,VR,Ground
+SL3_Ground_VR_2019,2025,4,19,grass,woody debris,grass,grass,grass,VR,Ground
+DP1_Cable_Sel,2024,5,1,woody debris,shrub,litter,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,2,woody debris,woody debris,litter,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,3,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,4,tree,woody debris,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,5,woody debris,woody debris,woody debris,tree,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,6,litter,woody debris,woody debris,tree,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,7,woody debris,tree,litter,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,8,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,9,woody debris,woody debris,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,10,woody debris,shrub,tree,tree,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,11,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,12,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,13,shrub,tree,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,14,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,15,woody debris,woody debris,tree,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,16,woody debris,shrub,woody debris,tree,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,17,woody debris,shrub,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,18,woody debris,tree,woody debris,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,19,tree,shrub,tree,woody debris,NA,Selection,Cable
+DP1_Cable_Sel,2024,5,20,NA,NA,NA,NA,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,1,woody debris,woody debris,woody debris,tree,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,2,woody debris,woody debris,woody debris,shrub,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,3,tree,litter,woody debris,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,4,shrub,litter,litter,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,5,woody debris,litter,litter,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,6,litter,tree,fern,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,7,woody debris,woody debris,woody debris,fern,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,8,litter,litter,woody debris,litter,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,9,litter,fern,woody debris,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,10,litter,shrub,woody debris,litter,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,11,tree,litter,tree,bare ground,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,12,shrub,woody debris,litter,litter,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,13,shrub,woody debris,litter,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,14,woody debris,woody debris,forb,tree,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,15,fern,tree,woody debris,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,16,shrub,woody debris,fern,woody debris,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,17,forb,woody debris,forb,litter,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,18,fern,woody debris,forb,shrub,NA,Selection,Cable
+DP2_Cable_Sel,2024,5,19,woody debris,woody debris,forb,shrub,NA,Selection,Cable
+HG5_Ground_VR,2024,5,1,shrub,shrub,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,2,woody debris,shrub,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,3,shrub,shrub,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,4,tree,shrub,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,5,tree,shrub,litter,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,6,shrub,shrub,litter,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,7,shrub,shrub,litter,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,8,shrub,shrub,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,9,shrub,tree,shrub,woody debris,NA,VR,Ground
+HG5_Ground_VR,2024,5,10,shrub,tree,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,11,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,12,shrub,tree,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,13,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,14,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,15,shrub,shrub,tree,litter,NA,VR,Ground
+HG5_Ground_VR,2024,5,16,litter,shrub,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,17,tree,shrub,shrub,shrub,NA,VR,Ground
+HG5_Ground_VR,2024,5,18,shrub,shrub,shrub,litter,NA,VR,Ground
+HG5_Ground_VR,2024,5,19,shrub,shrub,woody debris,woody debris,NA,VR,Ground
+HG7_Ground_VR,2024,5,1,litter,litter,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,2,litter,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,3,woody debris,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,4,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,5,tree,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,6,woody debris,tree,woody debris,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,7,shrub,woody debris,woody debris,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,8,shrub,litter,litter,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,9,shrub,shrub,litter,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,10,shrub,woody debris,tree,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,11,shrub,shrub,woody debris,tree,NA,VR,Ground
+HG7_Ground_VR,2024,5,12,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,13,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,14,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,15,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,16,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,17,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,18,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,19,shrub,shrub,shrub,shrub,NA,VR,Ground
+HG7_Ground_VR,2024,5,20,NA,NA,NA,NA,NA,VR,Ground
+HITM4_Cable_VR,2024,5,1,woody debris,woody debris,tree,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,2,shrub,woody debris,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,3,woody debris,woody debris,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,4,woody debris,woody debris,tree,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,5,litter,woody debris,litter,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,6,woody debris,bare ground,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,7,tree,woody debris,woody debris,woody debris,NA,VR,Cable
+HITM4_Cable_VR,2024,5,8,shrub,tree,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,9,shrub,woody debris,shrub,woody debris,NA,VR,Cable
+HITM4_Cable_VR,2024,5,10,shrub,woody debris,shrub,woody debris,NA,VR,Cable
+HITM4_Cable_VR,2024,5,11,litter,shrub,shrub,tree,NA,VR,Cable
+HITM4_Cable_VR,2024,5,12,woody debris,shrub,tree,tree,NA,VR,Cable
+HITM4_Cable_VR,2024,5,13,litter,shrub,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,14,woody debris,shrub,woody debris,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,15,woody debris,woody debris,woody debris,tree,NA,VR,Cable
+HITM4_Cable_VR,2024,5,16,tree,litter,shrub,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,17,litter,woody debris,shrub,shrub,NA,VR,Cable
+HITM4_Cable_VR,2024,5,18,woody debris,moss,shrub,woody debris,NA,VR,Cable
+HITM4_Cable_VR,2024,5,19,woody debris,shrub,shrub,woody debris,NA,VR,Cable
+WDA1_Cable_Sel,2024,5,1,woody debris,tree,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,2,fern,woody debris,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,3,woody debris,regeneration,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,4,litter,woody debris,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,5,forb,woody debris,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,6,forb,shrub,fern,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,7,forb,shrub,fern,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,8,woody debris,shrub,shrub,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,9,woody debris,shrub,woody debris,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,10,litter,woody debris,fern,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,11,litter,woody debris,forb,woody debris,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,12,forb,woody debris,forb,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,13,tree,woody debris,forb,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,14,litter,woody debris,forb,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,15,litter,woody debris,forb,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,16,woody debris,woody debris,litter,tree,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,17,litter,litter,litter,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,18,woody debris,woody debris,litter,moss,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,19,woody debris,woody debris,litter,shrub,NA,Selection,Cable
+WDA1_Cable_Sel,2024,5,20,NA,NA,NA,NA,NA,Selection,Cable
+WDA2_Ground_Sel,2024,5,1,woody debris,regeneration,woody debris,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,2,woody debris,litter,regeneration,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,3,woody debris,litter,tree,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,4,woody debris,woody debris,shrub,litter,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,5,woody debris,woody debris,woody debris,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,6,tree,woody debris,litter,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,7,litter,woody debris,woody debris,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,8,litter,tree,litter,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,9,woody debris,woody debris,woody debris,litter,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,10,tree,woody debris,litter,litter,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,11,litter,litter,litter,woody debris,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,12,litter,shrub,tree,litter,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,13,litter,tree,tree,litter,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,14,litter,woody debris,tree,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,15,shrub,woody debris,tree,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,16,shrub,litter,woody debris,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,17,shrub,regeneration,woody debris,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,18,woody debris,woody debris,woody debris,tree,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,19,woody debris,woody debris,litter,forb,NA,Selection,Ground
+WDA2_Ground_Sel,2024,5,20,NA,NA,NA,NA,NA,Selection,Ground
+WDG_Cable_VR,2024,5,1,litter,tree,woody debris,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,2,litter,woody debris,woody debris,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,3,woody debris,litter,woody debris,tree,NA,VR,Cable
+WDG_Cable_VR,2024,5,4,woody debris,shrub,woody debris,tree,NA,VR,Cable
+WDG_Cable_VR,2024,5,5,litter,woody debris,shrub,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,6,woody debris,tree,shrub,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,7,tree,shrub,woody debris,fern,NA,VR,Cable
+WDG_Cable_VR,2024,5,8,woody debris,woody debris,shrub,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,9,tree,litter,shrub,shrub,NA,VR,Cable
+WDG_Cable_VR,2024,5,10,woody debris,woody debris,litter,fern,NA,VR,Cable
+WDG_Cable_VR,2024,5,11,woody debris,woody debris,shrub,litter,NA,VR,Cable
+WDG_Cable_VR,2024,5,12,woody debris,woody debris,litter,regeneration,NA,VR,Cable
+WDG_Cable_VR,2024,5,13,woody debris,tree,woody debris,litter,NA,VR,Cable
+WDG_Cable_VR,2024,5,14,fern,shrub,woody debris,litter,NA,VR,Cable
+WDG_Cable_VR,2024,5,15,tree,shrub,litter,tree,NA,VR,Cable
+WDG_Cable_VR,2024,5,16,woody debris,shrub,tree,litter,NA,VR,Cable
+WDG_Cable_VR,2024,5,17,woody debris,shrub,woody debris,litter,NA,VR,Cable
+WDG_Cable_VR,2024,5,18,woody debris,shrub,woody debris,woody debris,NA,VR,Cable
+WDG_Cable_VR,2024,5,19,litter,litter,shrub,shrub,NA,VR,Cable
+CT1_Ground_CT,2025,5,1,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,2,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,3,woody debris,woody debris,woody debris,bare ground,bare ground,Comm_thin,Ground
+CT1_Ground_CT,2025,5,4,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,5,bare ground,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,6,bare ground,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,7,bare ground,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,8,bare ground,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,9,woody debris,woody debris,bare ground,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,10,woody debris,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,11,woody debris,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,12,bare ground,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,13,bare ground,woody debris,woody debris,bare ground,tree,Comm_thin,Ground
+CT1_Ground_CT,2025,5,14,woody debris,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,15,woody debris,woody debris,woody debris,bare ground,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,16,woody debris,woody debris,woody debris,woody debris,woody debris,Comm_thin,Ground
+CT1_Ground_CT,2025,5,17,woody debris,woody debris,woody debris,bare ground,litter,Comm_thin,Ground
+CT1_Ground_CT,2025,5,18,woody debris,woody debris,woody debris,bare ground,litter,Comm_thin,Ground
+CT1_Ground_CT,2025,5,19,woody debris,woody debris,woody debris,bare ground,litter,Comm_thin,Ground
+NRC_Ground_VR,2025,5,1,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,2,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,3,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,4,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,5,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,6,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,7,bare ground,woody debris,woody debris,woody debris,shrub,VR,Ground
+NRC_Ground_VR,2025,5,8,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,9,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,10,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,11,bare ground,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,12,bare ground,tree,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,13,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+NRC_Ground_VR,2025,5,14,litter,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,15,litter,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,16,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,17,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,18,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+NRC_Ground_VR,2025,5,19,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+YB1A_Cable_Sel,2025,5,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,2,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,3,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,5,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,6,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,9,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,12,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,13,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,14,woody debris,woody debris,woody debris,woody debris,litter,Selection,Cable
+YB1A_Cable_Sel,2025,5,15,woody debris,woody debris,litter,woody debris,litter,Selection,Cable
+YB1A_Cable_Sel,2025,5,16,woody debris,woody debris,woody debris,woody debris,litter,Selection,Cable
+YB1A_Cable_Sel,2025,5,17,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,18,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1A_Cable_Sel,2025,5,19,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB1B_Ground_Sel,2025,5,1,woody debris,shrub,woody debris,litter,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,2,woody debris,shrub,woody debris,shrub,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,3,woody debris,shrub,woody debris,litter,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,4,woody debris,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,5,woody debris,woody debris,shrub,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,6,shrub,woody debris,shrub,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,7,shrub,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,8,shrub,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,9,shrub,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,10,woody debris,shrub,woody debris,shrub,litter,Selection,Ground
+YB1B_Ground_Sel,2025,5,11,woody debris,shrub,woody debris,woody debris,litter,Selection,Ground
+YB1B_Ground_Sel,2025,5,12,bare ground,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,13,shrub,woody debris,woody debris,shrub,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,14,woody debris,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,15,woody debris,woody debris,bare ground,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,16,shrub,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+YB1B_Ground_Sel,2025,5,17,shrub,woody debris,bare ground,woody debris,shrub,Selection,Ground
+YB1B_Ground_Sel,2025,5,18,shrub,woody debris,woody debris,woody debris,litter,Selection,Ground
+YB1B_Ground_Sel,2025,5,19,shrub,woody debris,shrub,shrub,litter,Selection,Ground
+YB2A_Cable_Sel,2025,5,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,2,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,3,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,5,woody debris,woody debris,shrub,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,6,woody debris,woody debris,shrub,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,7,woody debris,woody debris,shrub,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,8,shrub,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,9,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,12,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,13,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,14,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,15,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,16,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,17,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,18,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+YB2A_Cable_Sel,2025,5,19,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+YB2B_Ground_Sel,2025,5,1,woody debris,woody debris,woody debris,bare ground,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,2,shrub,woody debris,woody debris,bare ground,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,3,bare ground,bare ground,woody debris,bare ground,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,4,bare ground,bare ground,woody debris,bare ground,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,5,bare ground,bare ground,woody debris,bare ground,shrub,Selection,Ground
+YB2B_Ground_Sel,2025,5,6,bare ground,bare ground,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,7,litter,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,9,woody debris,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,12,woody debris,woody debris,woody debris,shrub,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,13,woody debris,woody debris,litter,shrub,bare ground,Selection,Ground
+YB2B_Ground_Sel,2025,5,14,shrub,shrub,woody debris,shrub,bare ground,Selection,Ground
+YB2B_Ground_Sel,2025,5,15,woody debris,shrub,litter,shrub,bare ground,Selection,Ground
+YB2B_Ground_Sel,2025,5,16,woody debris,shrub,woody debris,tree,bare ground,Selection,Ground
+YB2B_Ground_Sel,2025,5,17,woody debris,shrub,woody debris,shrub,bare ground,Selection,Ground
+YB2B_Ground_Sel,2025,5,18,woody debris,shrub,woody debris,woody debris,woody debris,Selection,Ground
+YB2B_Ground_Sel,2025,5,19,tree,woody debris,woody debris,shrub,woody debris,Selection,Ground
+YB3A_Cable_VR,2025,5,1,woody debris,woody debris,woody debris,woody debris,shrub,VR,Cable
+YB3A_Cable_VR,2025,5,2,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,3,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,4,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,5,woody debris,litter,tree,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,6,woody debris,woody debris,woody debris,woody debris,litter,VR,Cable
+YB3A_Cable_VR,2025,5,7,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,8,bare ground,woody debris,litter,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,9,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,10,woody debris,woody debris,tree,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,11,litter,shrub,tree,woody debris,litter,VR,Cable
+YB3A_Cable_VR,2025,5,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,13,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,14,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,15,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,16,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,17,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,18,woody debris,tree,woody debris,woody debris,woody debris,VR,Cable
+YB3A_Cable_VR,2025,5,19,woody debris,tree,woody debris,woody debris,woody debris,VR,Cable
+YB3B_Ground_VR,2025,5,1,woody debris,woody debris,bare ground,woody debris,bare ground,VR,Ground
+YB3B_Ground_VR,2025,5,2,woody debris,woody debris,bare ground,woody debris,bare ground,VR,Ground
+YB3B_Ground_VR,2025,5,3,woody debris,woody debris,bare ground,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,4,woody debris,woody debris,litter,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,5,woody debris,woody debris,litter,shrub,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,6,woody debris,woody debris,litter,litter,bare ground,VR,Ground
+YB3B_Ground_VR,2025,5,7,bare ground,stump,woody debris,litter,regeneration,VR,Ground
+YB3B_Ground_VR,2025,5,8,bare ground,woody debris,litter,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,9,bare ground,litter,litter,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,10,bare ground,shrub,woody debris,bare ground,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,11,bare ground,litter,woody debris,bare ground,regeneration,VR,Ground
+YB3B_Ground_VR,2025,5,12,bare ground,bare ground,woody debris,bare ground,regeneration,VR,Ground
+YB3B_Ground_VR,2025,5,13,bare ground,bare ground,woody debris,bare ground,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,14,bare ground,bare ground,bare ground,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,15,bare ground,bare ground,bare ground,woody debris,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,16,bare ground,bare ground,bare ground,bare ground,woody debris,VR,Ground
+YB3B_Ground_VR,2025,5,17,bare ground,litter,bare ground,bare ground,regeneration,VR,Ground
+YB3B_Ground_VR,2025,5,18,bare ground,litter,bare ground,bare ground,regeneration,VR,Ground
+YB3B_Ground_VR,2025,5,19,bare ground,woody debris,bare ground,bare ground,regeneration,VR,Ground
+DP1_Cable_Sel,2025,6,1,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,2,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,3,woody debris,woody debris,litter,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,4,woody debris,woody debris,shrub,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,5,woody debris,woody debris,tree,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,6,woody debris,woody debris,tree,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,7,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,9,woody debris,litter,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,11,woody debris,litter,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,13,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,14,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,15,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,16,woody debris,woody debris,woody debris,tree,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,17,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,18,litter,woody debris,woody debris,litter,woody debris,Selection,Cable
+DP1_Cable_Sel,2025,6,19,litter,woody debris,woody debris,forb,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,1,litter,woody debris,tree,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,2,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,3,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,4,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,5,woody debris,woody debris,woody debris,woody debris,forb,Selection,Cable
+DP2_Cable_Sel,2025,6,6,woody debris,forb,woody debris,woody debris,litter,Selection,Cable
+DP2_Cable_Sel,2025,6,7,forb,woody debris,woody debris,woody debris,fern,Selection,Cable
+DP2_Cable_Sel,2025,6,8,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,9,regeneration,woody debris,woody debris,litter,litter,Selection,Cable
+DP2_Cable_Sel,2025,6,10,woody debris,woody debris,woody debris,fern,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,13,woody debris,woody debris,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,14,forb,litter,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,15,woody debris,litter,fern,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,16,woody debris,shrub,woody debris,woody debris,litter,Selection,Cable
+DP2_Cable_Sel,2025,6,17,woody debris,tree,woody debris,woody debris,litter,Selection,Cable
+DP2_Cable_Sel,2025,6,18,woody debris,tree,woody debris,woody debris,woody debris,Selection,Cable
+DP2_Cable_Sel,2025,6,19,regeneration,woody debris,woody debris,woody debris,regeneration,Selection,Cable
+HG5_Ground_VR,2025,6,1,woody debris,litter,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,2,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,3,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,4,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,5,woody debris,woody debris,woody debris,bare ground,bare ground,VR,Ground
+HG5_Ground_VR,2025,6,6,woody debris,woody debris,woody debris,litter,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,7,woody debris,woody debris,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,8,woody debris,woody debris,woody debris,bare ground,bare ground,VR,Ground
+HG5_Ground_VR,2025,6,9,woody debris,woody debris,woody debris,bare ground,litter,VR,Ground
+HG5_Ground_VR,2025,6,10,woody debris,woody debris,woody debris,bare ground,litter,VR,Ground
+HG5_Ground_VR,2025,6,11,woody debris,bare ground,woody debris,bare ground,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,litter,VR,Ground
+HG5_Ground_VR,2025,6,13,shrub,woody debris,woody debris,woody debris,litter,VR,Ground
+HG5_Ground_VR,2025,6,14,moss,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,15,shrub,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,16,shrub,litter,woody debris,woody debris,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,17,shrub,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HG5_Ground_VR,2025,6,18,shrub,shrub,bare ground,woody debris,litter,VR,Ground
+HG5_Ground_VR,2025,6,19,shrub,tree,bare ground,litter,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,1,woody debris,litter,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,2,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,3,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,4,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,5,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,6,bare ground,litter,woody debris,litter,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,7,tree,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,8,woody debris,woody debris,woody debris,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,9,litter,litter,woody debris,litter,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,10,litter,litter,woody debris,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,11,bare ground,woody debris,woody debris,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,12,bare ground,woody debris,litter,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,13,bare ground,woody debris,litter,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,14,bare ground,shrub,bare ground,woody debris,litter,VR,Ground
+HG7_Ground_VR,2025,6,15,bare ground,shrub,litter,woody debris,woody debris,VR,Ground
+HG7_Ground_VR,2025,6,16,woody debris,shrub,shrub,litter,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,17,woody debris,shrub,shrub,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,18,woody debris,shrub,shrub,woody debris,bare ground,VR,Ground
+HG7_Ground_VR,2025,6,19,litter,shrub,shrub,woody debris,bare ground,VR,Ground
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,1,woody debris,litter,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,2,litter,shrub,woody debris,litter,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,3,litter,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,4,woody debris,shrub,woody debris,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,5,woody debris,shrub,tree,bare ground,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,6,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,7,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,8,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,9,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,10,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,11,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,12,woody debris,woody debris,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,13,woody debris,shrub,woody debris,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,14,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,15,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,16,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,17,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,18,woody debris,shrub,litter,woody debris,woody debris,VR,Cable
+HITM4_Cable_VR,2025,6,19,woody debris,tree,litter,woody debris,woody debris,VR,Cable
