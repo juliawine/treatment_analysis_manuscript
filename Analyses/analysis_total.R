@@ -6,6 +6,11 @@ library(grid)
 library(gridExtra)
 library(gtable)
 library(ggpattern)
+library(stringr)
+library(knitr)
+library(dplyr)
+library(patchwork)
+
 
 source(here::here("Analyses/data_formatting.R"))
 
@@ -20,7 +25,19 @@ model_total <- lme(log(load) ~ treatment * before_after + location,
 
 summary(model_total)
 
-# creating residuals
+# model with normal variance
+model_equal <- lme(log(load) ~ treatment * before_after + location,
+                   random = ~1|site, 
+                   data = long_df_total)
+
+# ---- residuals ----
+# creating residuals for model without variance structure
+long_df_resid_equal <-  long_df_resid_equal %>% mutate(
+  res3 = residuals(model_equal, type = "pearson", scaled = T),
+  fit3 = fitted(model_equal)
+)
+
+# creating residuals with relaxed variance for location
 long_df_total <-  long_df_total %>% mutate(
   res3 = residuals(model_total, type = "pearson", scaled = T),
   fit3 = fitted(model_total)
@@ -64,6 +81,7 @@ ggplot(long_df_total, aes( x = res3)) +
   geom_histogram() +
   theme_bw()
 
+# ---- fuel load calcs and statistics ----
 # change from before to after within each treatment on log scale, 
 # back transformed to ratios on data scale
 emm_treat1 <- emmeans(
@@ -79,6 +97,10 @@ emm_treat1 <- emmeans(
          upper_per = (upper.CL-1)*100) %>%
   as_tibble()
 
+
+# overall F-test (treatment:time row is interaction)
+anova(model_total, type = "marginal")
+
 # emmeans for each treatment:time combination
 emm_cb <- emmeans(model_total, ~ treatment * before_after)
 
@@ -89,6 +111,50 @@ trt_con_total <- contrast(emm_cb,
                           reverse = T) %>%
   summary(type = "response") %>%
   as_tibble()
+
+# getting pairwise contrasts into a table
+# save contrast object
+trt_con_total <- contrast(emm_cb,
+                          interaction = c("pairwise", "consec"),
+                          adjust = "mvt",
+                          reverse = TRUE)
+
+# get ratios, CIs, and p-values in one table
+trt_con_total_tbl <- summary(trt_con_total,
+                             infer = c(TRUE, TRUE),   # c(CIs, p-values)
+                             type = "response") %>%
+  as_tibble()
+
+abbrev <- c("Selection_Ground_none"   = "SGN",
+            "Selection_Ground_basic"  = "SGB",
+            "Selection_Cable_none"    = "SCN",
+            "VR_Ground_none"          = "VRGN",
+            "VR_Ground_basic"         = "VRGB",
+            "VR_Ground_pile_burn"     = "VRGPB",
+            "VR_Cable_none"           = "VRCN")
+
+# make table more readable
+pairwise_total <- trt_con_total_tbl %>%
+  mutate(
+    Comparison = str_replace_all(treatment_pairwise, abbrev) %>%
+      str_replace(" / ", " vs "),
+    across(c(ratio, lower.CL, upper.CL, SE), ~ round(.x, 2)),
+    p.value = signif(p.value, 2)
+  ) %>%
+  select(Comparison,
+         Ratio = ratio,
+         `Lower CI` = lower.CL,
+         `Upper CI` = upper.CL,
+         `Adjusted p` = p.value,
+         SE = SE)
+
+# get in latex format
+kable(pairwise_total, format = "latex", booktabs = TRUE)
+
+# tables for overall model effects/SDs
+summary(model_total)$tTable  # fixed-effects table
+VarCorr(model_total)  # site SD and residual SD
+model_total$modelStruct$varStruct  # relative residual SDs by location
 
 
 # ---- additional comparisons ----
@@ -176,7 +242,7 @@ cover_comp_diff <- percent_cover_comp %>%
             .groups = "drop") %>%
   complete(treatment, cover_type, year, 
            fill = list(prop = 0)) %>%  
-  filter(!treatment %in% c("VR_Cable_basic", "Selection_Cable_basic", "Comm_thin_Ground_thin")) %>%                  # no 2024 baseline
+  filter(!treatment %in% c("VR_Cable_basic", "Selection_Cable_basic", "Comm_thin_Ground_thin")) %>%  # no 2024 baseline
   group_by(treatment, cover_type) %>%
   arrange(year, .by_group = TRUE) %>%
   mutate(diff = prop - lag(prop)) %>%
@@ -188,7 +254,6 @@ cover_comp_diff <- percent_cover_comp %>%
               names_prefix = "diff_")
 
 # ---- plots ----
-
 # back-transformed ratios
 (
 g1_ratio <- ggplot(emm_treat1, aes(x = treatment, y = ratio)) +
@@ -218,14 +283,16 @@ emmtreat_t1 <- emm_treat1 %>%
 
 # fuel bed composition change
 (
-  g2_composition <- ggplot(fuel_comp, 
+  g2_composition <- ggplot(fuel_comp |> 
+                             dplyr::filter(treatment != "Comm_thin_Ground_thin") |> 
+                             droplevels(), 
                            aes(x = factor(year), 
                                y = pct, 
                                fill = class)) +
   geom_col(color = "black", linewidth = 0.2) +
   facet_wrap(~ treatment, 
              ncol = 3,
-             labeller = as_labeller(treatment_abbrev_thin)
+             labeller = as_labeller(treatment_abbrev)
              ) +
  
   scale_fill_discrete(
@@ -241,7 +308,7 @@ emmtreat_t1 <- emm_treat1 %>%
     )
   ) + 
   labs(
-    x = "Treatment",
+    x = "Sampling year",
     y = "Percent of total fuel load",
   ) +
   scale_y_continuous(expand = c(0, 0)) +
@@ -295,3 +362,54 @@ g_scatter <- ggplot(change_total,
     theme(panel.grid.minor = element_blank()
     )
 )
+
+# residual plots
+# dataframe of residuals
+diag_df <- long_df_total %>%
+  mutate(
+    res_common = resid(model_equal, type = "pearson"),  # common variance
+    res_loc    = resid(model_total, type = "pearson"),  # location-specific variance
+    fit_final  = fitted(model_total),
+    treatment_ab = factor(unname(abbrev[as.character(treatment)]),
+                          levels = abbrev),
+    location_lab = factor(ifelse(location == "Ft_Bragg", "Fort Bragg",
+                                 as.character(location)),
+                          levels = c("Humboldt", "Fort Bragg", "Mendocino"))
+  )
+
+loc_cols   <- c("Humboldt" = "#D55E00", "Fort Bragg" = "#009E73", "Mendocino" = "#0072B2")
+loc_shapes <- c("Humboldt" = 16, "Fort Bragg" = 17, "Mendocino" = 15)
+ylims      <- c(-2.5, 2.5)
+
+# function for creating residuals graphs for both models
+resid_by_trt <- function(res_col, subtitle) {
+  ggplot(diag_df, aes(x = treatment_ab, y = .data[[res_col]],
+                      color = location_lab, shape = location_lab)) +
+    geom_hline(yintercept = 0, linetype = "dashed") +
+    geom_point(size = 2.2, position = position_jitter(width = 0.12, height = 0, seed = 1)) +
+    scale_color_manual(name = "Location", values = loc_cols) +
+    scale_shape_manual(name = "Location", values = loc_shapes) +
+    coord_cartesian(ylim = ylims) +
+    labs(x = "Treatment", y = "Standardized residuals", subtitle = subtitle) +
+    theme_bw(base_size = 12)
+}
+
+# individual residual plots
+pa <- resid_by_trt("res_common", "Common residual variance")
+pb <- resid_by_trt("res_loc",    "Location-specific residual variance")
+
+pc <- ggplot(diag_df, aes(x = fit_final, y = res_loc)) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  geom_point(size = 2) +
+  coord_cartesian(ylim = ylims) +
+  labs(x = "Fitted values", y = "Standardized residuals",
+       subtitle = "Final model: residuals vs. fitted values") +
+  theme_bw(base_size = 12)
+
+# combining residual plots into one
+fig_resid <- (pa | pb) / (pc | guide_area()) +
+  plot_layout(guides = "collect") +
+  plot_annotation(tag_levels = "a")
+
+fig_resid
+ggsave("figS_residuals.png", fig_resid, width = 10, height = 7, dpi = 600)

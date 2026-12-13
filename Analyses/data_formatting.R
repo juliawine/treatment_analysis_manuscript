@@ -398,6 +398,26 @@ fuel_comp_series <- fuel_data %>%
   ) %>%
   ungroup()
 
+# pile fuel load per site (tons/acre), entered by hand for sites with piles
+# = sum of (pile load x proportion in plot) across the 5 plots x 4
+pile_manual <- tibble::tribble(
+  ~site,    ~year, ~load,
+  "site_A", 2025,  12.3,   # replace with your values
+  "site_B", 2025,   8.7
+)
+
+# all site-years in the data, so every other site gets 0
+site_keys <- fuel_data %>%
+  filter(year %in% c(2024, 2025)) %>%
+  distinct(site, year, silv, yarding, site_prep)
+
+pile_rows <- site_keys %>%
+  left_join(pile_manual, by = c("site", "year")) %>%
+  mutate(load  = tidyr::replace_na(load, 0),
+         class = "pile")
+
+fuel_data_all <- bind_rows(fuel_data, pile_rows)
+
 ## ---- thinned ----
 
 # dataset for thinned stands
