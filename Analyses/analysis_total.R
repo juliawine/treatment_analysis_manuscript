@@ -298,11 +298,11 @@ emmtreat_t1 <- emm_treat1 %>%
   scale_fill_discrete(
     name = "Fuel class",
     labels = c(
-      "one_hr" = "1 hr",
-      "ten_hr" = "10 hr",
-      "hundred_hr" = "100 hr",
-      "thousand_hr_s" = "1000 hr, solid",
-      "thousand_hr_r" = "1000 hr, rotten",
+      "one_hr" = "1-h",
+      "ten_hr" = "10-h",
+      "hundred_hr" = "100-h",
+      "thousand_hr_s" = "1000-h, solid",
+      "thousand_hr_r" = "1000-h, rotten",
       "litter" = "Litter",
       "duff" = "Duff"
     )
@@ -331,7 +331,7 @@ g_cover <- ggplot(percent_cover_comp,
              labeller = as_labeller(treatment_abbrev_thin)
   ) +
   labs(
-    x = "Treatment",
+    x = "Sampling year",
     y = "Percent of total ground cover",
     fill = "Cover type"
   ) +
