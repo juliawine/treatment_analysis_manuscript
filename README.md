@@ -13,3 +13,4 @@ Within the Analyses folder there are five files:
   - analysis_total: model, residuals, and plots for total fuel load (all fuel classes combined)
   - data_formatting: data organized into data frames for analyses
 
+Zenodo DOI: https://doi.org/10.5281/zenodo.25422582
